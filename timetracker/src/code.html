@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <base target="_top">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+    integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  
+
+  <style>
+    body,
+    html {
+      height: 100%;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-image: url('https://generated-assets.prod.myninja.ai/ba1e02f1-dcaf-47ce-9065-148f571fe385/39071015-3e9c-4564-8013-c5a16b64c6f2_2.jpeg');
+      /* background-image: url('https://generated-assets.prod.myninja.ai/670bea61-2fd0-41d1-8411-e55fb3cbd053/5050bd3e-3b1d-4103-9223-961bb39f7e20_0.png');  */
+      background-size: 100% 120%;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      font-family: Arial, sans-serif;
+
+    }
+
+
+
+
+
+    h1 {
+      color: #a10909;
+      font-size: 3rem;
+      margin-bottom: 1vmin;
+      font-weight: bolder;
+    }
+
+
+    #datamessage{
+      background-color:green;
+      color:white;
+    }
+
+
+
+
+    #system-date {
+      font-size: large;
+      color: #333;
+      font-weight: 500;
+      margin-bottom: 4vmin;
+      font-weight: bold;
+    }
+
+    .form-container {
+      background-color: rgba(255, 255, 255, 0.4);
+      padding: 10vmin;
+      border-radius: 10px;
+      box-shadow: -31px 48px 15px rgba(0, 0, 0, 0.3);
+      border: 1px solid #dee2e6;
+      /* width: 100%;
+      max-width: 80vh; */
+      z-index: 10;
+      /* backdrop-filter: blur(5px); */
+      height: auto;
+      width: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+
+    }
+
+    #message {
+      font-weight: bold;
+      font-size: 15px;
+    }
+
+
+
+    .btn-custom {
+      width: auto;
+      padding-left:5vmin;
+       padding-right:5vmin;
+      margin-bottom: 3vmin;
+    }
+
+
+
+    .break-container {
+      margin-top: 2vmin;
+    }
+
+
+
+      
+    @media (max-width: 1154px) {
+      h1 {
+        color: #a10909;
+        font-size: 5rem;
+        margin-bottom: 1vmin;
+        font-weight: bolder;
+        margin-top: 10vmin;
+      }
+
+   .form-container {
+        background-color: rgba(255, 255, 255, 0.4);
+        padding: 10vmin;
+        border-radius: 10px;
+        box-shadow: -31px 48px 15px rgba(0, 0, 0, 0.3);
+        border: 1px solid #dee2e6;
+        /* width: 100%;
+      max-width: 80vh; */
+        z-index: 10;
+        /* backdrop-filter: blur(5px); */
+       height: auto;
+        width: 80vh;
+        display: flex;
+        align-items: center;
+       justify-content: center;
+       flex-direction: column;
+       overflow: auto;
+        scrollbar-width: thin;
+        margin-top: 10vmin;
+
+      }
+      
+
+    .btn-custom {
+      width: auto;
+      padding-left:5vmin;
+       padding-right:5vmin;
+      margin-bottom: 3vmin;
+      font-size:25px;
+    }
+
+
+
+/* Center the dropdowns within the form-group */
+      .form-group {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+      }
+
+      #system-date {
+        font-size: 2.5rem;
+      }
+
+      
+
+      #details {
+        font-weight: bold;
+        /* margin-top: 4vmin; */
+        font-size: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+     #employee {
+        height: 7vmin;
+        font-size: 35px;
+        width: auto;
+      }
+
+       #message,#break-lunch-message {
+      font-weight: bold;
+      font-size: 35px;
+    }
+
+      #break1-container,
+      #break2-container {
+        font-size: 35px;
+        font-weight: bold;
+      }
+
+      /* #break1,
+      #break2 {
+        height: 12vmin;
+        font-size: 45px;
+        width: 60vmin;
+      } */
+
+      #report{
+         width: auto;
+      padding-left:5vmin;
+       padding-right:5vmin;
+      margin-bottom: 3vmin;
+      font-size:25px;
+        
+      }
+    }
+
+    /* Media query for mobile devices */
+    @media (max-width: 950px) {
+      h1 {
+        color: #a10909;
+        font-size: 8rem;
+        margin-bottom: 1vmin;
+        font-weight: bolder;
+        margin-top: 10vmin;
+      }
+
+      .form-container {
+        background-color: rgba(255, 255, 255, 0.4);
+        /* padding: 10vmin; */
+        border-radius: 10px;
+        box-shadow: -31px 48px 15px rgba(0, 0, 0, 0.3);
+        border: 1px solid #dee2e6;
+        /* width: 100%;
+      max-width: 80vh; */
+        z-index: 10;
+        /* backdrop-filter: blur(5px); */
+        height: auto;
+        width: 80vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        overflow: auto;
+        scrollbar-width: thin;
+        margin-top: 10vmin;
+      }
+
+      /* Ensure the form-group is centered within the form-row */
+      .form-row {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+      }
+
+       #message {
+      font-weight: bold;
+      font-size: 15px;
+    }
+
+      /* Center the dropdowns within the form-group */
+      .form-group {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+      }
+
+      #system-date {
+        font-size: 2.5rem;
+      }
+
+     /* width: auto;
+      padding-left:5vmin;
+       padding-right:5vmin;
+      margin-bottom: 3vmin; */
+
+      #details {
+        font-weight: bold;
+        margin-top: 4vmin;
+        font-size: 80px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      #employee {
+        height: 12vmin;
+        font-size: 45px;
+        width: 60vmin;
+      }
+
+      #break1-container,
+      #break2-container {
+        font-size: 35px;
+        font-weight: bold;
+      }
+
+      /* #break1,
+      #break2 {
+        height: 12vmin;
+        font-size: 45px;
+        width: 60vmin;
+      } */
+    }
+
+    /* Media query for mobile devices */
+    @media (max-width: 768px) {
+      h1 {
+        color: #a10909;
+        font-size: 8rem;
+        margin-bottom: 1vmin;
+        font-weight: bolder;
+        margin-top: 10vmin;
+      }
+
+      .form-container {
+        background-color: rgba(255, 255, 255, 0.4);
+        /* padding: 10vmin; */
+        border-radius: 10px;
+        box-shadow: -31px 48px 15px rgba(0, 0, 0, 0.3);
+        border: 1px solid #dee2e6;
+        /* width: 100%;
+      max-width: 80vh; */
+        z-index: 10;
+        /* backdrop-filter: blur(5px); */
+       height: auto;
+        width: 80vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        overflow: auto;
+        scrollbar-width: thin;
+        margin-top: 10vmin;
+      }
+
+      /* Ensure the form-group is centered within the form-row */
+      .form-row {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+      }
+
+      /* Center the dropdowns within the form-group */
+      .form-group {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+      }
+
+      #system-date {
+        font-size: 2.5rem;
+      }
+
+      .btn-custom {
+        margin-top: 2vmin;
+        font-size: 3.5rem;
+      }
+
+      #details {
+        font-weight: bold;
+        margin-top: 4vmin;
+        font-size: 80px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+     #employee {
+        height: 12vmin;
+        font-size: 45px;
+        width: 60vmin;
+      }
+
+      #break1-container,
+      #break2-container {
+        font-size: 35px;
+        font-weight: bold;
+      }
+
+      /* #break1,
+      #break2 {
+        height: 12vmin;
+        font-size: 45px;
+        width: 60vmin;
+      } */
+    }
+
+    /* Media query for extra small mobile devices */
+    @media (max-width: 480px) {
+      h1 {
+        color: #a10909;
+        font-size: 8rem;
+        margin-bottom: 1vmin;
+        font-weight: bolder;
+        margin-top: 10vmin;
+      }
+
+      .form-container {
+        background-color: rgba(255, 255, 255, 0.4);
+        /* padding: 10vmin; */
+        border-radius: 10px;
+        box-shadow: -31px 48px 15px rgba(0, 0, 0, 0.3);
+        border: 1px solid #dee2e6;
+        /* width: 100%;
+      max-width: 80vh; */
+        z-index: 10;
+        /* backdrop-filter: blur(5px); */
+        height: auto;
+        width: 80vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        overflow: auto;
+        scrollbar-width: thin;
+        margin-top: 10vmin;
+      }
+
+       #message {
+      font-weight: bold;
+      font-size: 15px;
+    }
+
+      /* Ensure the form-group is centered within the form-row */
+      .form-row {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+      }
+
+      /* Center the dropdowns within the form-group */
+      .form-group {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+      }
+
+     #system-date {
+        font-size: 2.5rem;
+      }
+
+      .btn-custom {
+        margin-top: 2vmin;
+        font-size: 3.5rem;
+      }
+
+      #details {
+        font-weight: bold;
+        margin-top: 4vmin;
+        font-size: 80px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+     }
+
+      #employee {
+        height: 12vmin;
+        font-size: 45px;
+        width: 60vmin;
+      }
+
+      #break1-container,
+      #break2-container {
+        font-size: 35px;
+       font-weight: bold;
+      }
+
+      /* #break1,
+      #break2 {
+        height: 12vmin;
+        font-size: 45px;
+        width: 60vmin;
+      } */
+
+    }
+  </style>
+
+
+  <script>
+    var breakFlags = [0, 0]; 
+    var lunchFlags = [0, 0];
+    var back=0
+
+    $(document).ready(function() {
+      getSystemDate();
+      getEmployees();
+    });
+
+    // Function to get the system-specific date and time
+    function getSystemDate() {
+      var options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+      var today = new Date();
+      var systemDate = today.toLocaleDateString(undefined, options);
+      var hours = today.getHours();
+      var minutes = today.getMinutes() < 10 ? '0' + today.getMinutes() : today.getMinutes();
+      
+      document.getElementById('system-date').innerHTML = systemDate;
+    }
+
+    function getEmployees() {
+      google.script.run.withSuccessHandler(function(ar) {
+        var employeeSelect = document.getElementById("employee");
+
+        // Default option with emoji
+        let option = document.createElement("option");
+        option.value = "";
+        option.text = "👨‍💼 Select Employee Name";
+        employeeSelect.appendChild(option);
+
+        // Populate employee list with total break time
+        ar.forEach(function(item) {
+          let option = document.createElement("option");
+          option.value = item[0];
+          option.text = "👨‍💼 " + item[0];
+          employeeSelect.appendChild(option);
+        });
+      }).getEmployees();
+    }
+
+
+    function checkClockInStatus() {
+      back=0;
+      var employee = document.getElementById("employee").value;
+
+      if (employee !== '') {
+        google.script.run.withSuccessHandler(function(isClockedIn) {
+          if (isClockedIn) {
+            checkBreak1Status(employee,breakFlags[0]);
+            checkBreak2Status(employee,breakFlags[1]);
+            checkLunch1Status(employee,lunchFlags[0]);
+            checkLunch2Status(employee,lunchFlags[1]);
+
+            $('#break-container, #lunch-container').show();
+            $('#clockout').show();
+            $('#report').hide();
+            $('#clockin').hide();
+            $('#back').show();
+            if(back===0){
+              setTimeout(function() {
+              $('#clockin').show();
+               $('#report').show();
+               $('#break-container, #lunch-container').hide();
+            $('#clockout').hide();
+            document.getElementById("employee").selectedIndex = 0;
+            }, 10000);
+            
+            }
+               
+
+          } 
+        }).hasEmployeeClockedIn(employee);
+      } 
+   }
+
+   function  checkBreak1Status(employee,break1){
+    //  var employee = document.getElementById("employee").value;
+      if (employee !== '') {
+        console.log("employee is",employee)
+        google.script.run.withSuccessHandler(function(isBreak1taken) {
+          console.log("break taken",isBreak1taken)
+          if (isBreak1taken) {
+            $('#break1').prop('disabled', true);
+          } 
+          else {
+            $('#break1').prop('disabled', false);
+          }
+        }).hasEmployeeTakenBreak1(employee);
+      } 
+
+   }
+
+   
+   function  checkBreak2Status(employee,break2){
+    //  var employee = document.getElementById("employee").value;
+      if (employee !== '') {
+        console.log("employee is",employee)
+        google.script.run.withSuccessHandler(function(isBreak2taken) {
+          console.log("break taken",isBreak2taken)
+          if (isBreak2taken) {
+            $('#break2').prop('disabled', true);
+          } 
+          else {
+            $('#break2').prop('disabled', false);
+          }
+        }).hasEmployeeTakenBreak2(employee);
+      } 
+
+   }
+
+   
+   function  checkLunch1Status(employee,lunch1){
+    //  var employee = document.getElementById("employee").value;
+      if (employee !== '') {
+        console.log("employee is",employee)
+        google.script.run.withSuccessHandler(function(isLunch1taken) {
+          // console.log("break taken",isLunch1taken)
+          if (isLunch1taken) {
+            $('#lunch1').prop('disabled', true);
+          } 
+          else {
+            $('#lunch1').prop('disabled', false);
+          }
+        }).hasEmployeeTakenLunch1(employee);
+      } 
+
+   }
+
+   
+   function  checkLunch2Status(employee,lunch2){
+    //  var employee = document.getElementById("employee").value;
+      if (employee !== '') {
+        console.log("employee is",employee)
+        google.script.run.withSuccessHandler(function(isLunch2taken) {
+          console.log("break taken",isLunch2taken)
+          if (isLunch2taken) {
+            $('#lunch2').prop('disabled', true);
+          } 
+          else {
+            $('#lunch2').prop('disabled', false);
+          }
+        }).hasEmployeeTakenLunch2(employee);
+      } 
+
+   }
+
+    function Break1(breakNum) {
+      breakFlags[breakNum - 1] = 1;
+        $('#message').html("");
+         $('#datamessage').html("");
+      var employee = document.getElementById("employee").value;
+      var break1 = (breakFlags[0] === 1 ? "10:00" : 0) ;
+      var break2 = (breakFlags[1] === 1 ? "10:00" : 0);
+      var lunch1 = (lunchFlags[0] === 1 ? "10:00" : 0) ;
+      var lunch2 = (lunchFlags[1] === 1 ? "10:00" : 0);
+       if (employee !== '') {
+        google.script.run.withSuccessHandler(function(isbreaktaken) {
+      $('#break' + breakNum).prop('disabled', true);
+      $('#datamessage').html("Data is being saved...").show();
+      $('#break-lunch-message').html(employee + ' has taken Break ' + breakNum)
+                               .removeClass("alert-warning")
+                               .addClass("alert-primary")
+                               .show();
+      setTimeout(function() {
+        $('#break-lunch-message').hide();
+      }, 5000);
+
+       setTimeout(function() {
+        $('#datamessage').hide();
+      }, 6000);
+      console.log("employee"+employee)
+        }).recordBreak1(employee, break1);
+    }
+    }
+
+    
+    function Break2(breakNum) {
+      breakFlags[breakNum - 1] = 1;
+        $('#message').html("");
+      var employee = document.getElementById("employee").value;
+      var break1 = (breakFlags[0] === 1 ? "10:00" : 0) ;
+      var break2 = (breakFlags[1] === 1 ? "10:00" : 0);
+      var lunch1 = (lunchFlags[0] === 1 ? "10:00" : 0) ;
+      var lunch2 = (lunchFlags[1] === 1 ? "10:00" : 0);
+       if (employee !== '') {
+        google.script.run.withSuccessHandler(function(isbreaktaken) {
+      $('#break' + breakNum).prop('disabled', true);
+      
+      $('#datamessage').html("Data is being saved...").show();
+      $('#break-lunch-message').html(employee + ' has taken Break ' + breakNum)
+                               .removeClass("alert-warning")
+                               .addClass("alert-primary")
+                               .show();
+      setTimeout(function() {
+        $('#break-lunch-message').hide();
+      }, 5000);
+      console.log("employee"+employee)
+        }).recordBreak2(employee, break2);
+    }
+    }
+
+
+
+
+    
+    function Lunch1(lunchNum) {
+      lunchFlags[lunchNum - 1] = 1;
+        $('#message').html("");
+      var employee = document.getElementById("employee").value;
+      var break1 = (breakFlags[0] === 1 ? "10:00" : 0) ;
+      var break2 = (breakFlags[1] === 1 ? "10:00" : 0);
+      var lunch1 = (lunchFlags[0] === 1 ? "10:00" : 0) ;
+      var lunch2 = (lunchFlags[1] === 1 ? "10:00" : 0);
+       if (employee !== '') {
+        google.script.run.withSuccessHandler(function(islunchtaken) {
+        
+      $('#lunch' + lunchNum).prop('disabled', true);
+      
+      $('#datamessage').html("Data is being saved...").show();
+      $('#break-lunch-message').html(employee + ' has taken Lunch ' + lunchNum)
+                               .removeClass("alert-warning")
+                               .addClass("alert-primary")
+                               .show();
+      setTimeout(function() {
+        $('#break-lunch-message').hide();
+      }, 5000);
+      console.log("employee"+employee)
+        }).recordLunch1(employee, lunch1);
+    }
+    }
+
+
+    
+    
+    function Lunch2(lunchNum) {
+      lunchFlags[lunchNum - 1] = 1;
+        $('#message').html("");
+      var employee = document.getElementById("employee").value;
+      var break1 = (breakFlags[0] === 1 ? "10:00" : 0) ;
+      var break2 = (breakFlags[1] === 1 ? "10:00" : 0);
+      var lunch1 = (lunchFlags[0] === 1 ? "10:00" : 0) ;
+      var lunch2 = (lunchFlags[1] === 1 ? "10:00" : 0);
+       if (employee !== '') {
+        google.script.run.withSuccessHandler(function(islunchtaken) {
+        
+      $('#lunch' + lunchNum).prop('disabled', true);
+      $('#break-lunch-message').html(employee + ' has taken Lunch ' + lunchNum)
+                               .removeClass("alert-warning")
+                               .addClass("alert-primary")
+                               .show();
+      setTimeout(function() {
+        $('#break-lunch-message').hide();
+      }, 5000);
+      console.log("employee"+employee)
+        }).recordLunch2(employee, lunch2);
+    }
+    }
+
+    function ClockIn() {
+      $('#message').html("");
+      var employee = document.getElementById("employee").value;
+
+      if (employee !== '') {
+        google.script.run.withSuccessHandler(function(ar) {
+          if (ar[0][0] === 'SUCCESS') {
+            $('#message').html(ar[0][2] + ' Clocked in at ' + ar[0][1])
+                         .removeClass("alert-warning")
+                         .addClass("alert-primary");
+            $('#clockin').prop('disabled', true);
+            $('#message').show();
+            $('#datamessage').html("Data is being saved...").show();
+             setTimeout(function() {
+              $('#datamessage').html("Data is being saved...").hide();
+              $('#message').hide();
+            }, 5000);
+             setTimeout(function() {
+              $('#clockin').prop('disabled', false);
+               document.getElementById("employee").selectedIndex = 0;
+            }, 5000);
+          } else {  
+            $('#message').html(ar[0][2] + ' ' + ar[0][0])
+                         .removeClass("alert-primary")
+                         .addClass("alert-warning");
+            $('#message').show();
+           
+             $('#clockout').show();
+               setTimeout(function() {
+              $('#message').hide();
+            }, 5000);
+
+             
+          }
+        }).clockIn(employee);
+      }
+    }
+
+
+    function ClockOut() {
+      $('#message').html("");
+      var employee = document.getElementById("employee").value;
+      var break1 = (breakFlags[0] === 1 ? "10:00" : 0) ;
+      var break2 = (breakFlags[1] === 1 ? "10:00" : 0);
+      var lunch1 = (lunchFlags[0] === 1 ? "10:00" : 0) ;
+      var lunch2 = (lunchFlags[1] === 1 ? "10:00" : 0);
+
+      if (employee !== '') {
+        google.script.run.withSuccessHandler(function(ar) {
+          if (ar[0][0] === 'SUCCESS') {
+            var adjustedTime = ar[0][2];  
+
+            $('#message').html(employee + ' clocked out at ' + ar[0][1] +
+                               '. Total time worked: ' + adjustedTime + ' hours.')
+              .removeClass("alert-warning")
+              .addClass("alert-primary");
+$('#datamessage').html("Data is being saved...").show();
+            setTimeout(function() {
+             $('#datamessage').html("Data is being saved...").hide();
+              $('#message').hide();
+            }, 5000);
+
+            // Reset buttons and fields
+            $('#clockin').prop('disabled', false);
+            $('#clockout').hide();
+            $('#break-container, #lunch-container').hide();
+            $('#report').show();
+            breakFlags[0] = 0;
+            breakFlags[1] = 0;
+            lunchFlags[0] = 0;
+            lunchFlags[1] = 0;
+            $('#break1').prop('disabled', false);
+            $('#break2').prop('disabled', false);
+            $('#lunch1').prop('disabled', false);
+            $('#lunch2').prop('disabled', false);
+
+            document.getElementById("employee").selectedIndex = 0;
+            $('#message').show();
+          } else {
+            $('#message').html(ar[0][0]).removeClass("alert-primary").addClass("alert-warning");
+            $('#message').show();
+             setTimeout(function() {
+              $('#message').hide();
+            }, 5000);
+
+          }
+        }).clockOut(employee, break1, break2, lunch1, lunch2);
+      }
+    }
+
+    function goToReport() {
+      window.open('https://script.google.com/macros/s/AKfycbx61kLL7bN5Zf1TjTm5Gv0dP1UpvUboWN5DaGGOKp0b/dev?page=login', '_blank'); 
+    }
+
+    function goBack(){
+       document.getElementById("employee").selectedIndex = 0;
+   $('#break-container, #lunch-container').hide();
+            $('#clockout').hide();
+            $('#report').show();
+            $('#clockin').show();
+            back=1;
+
+}
+
+  </script>
+
+  </script>
+
+</head>
+
+
+<body>
+
+  <div class="container form-container">
+    <h1 class="text-center">Time Tracker</h1>
+    <div id="system-date"></div> 
+
+    <form>
+      <div class="form-row" id="details">
+        <div class="form-group col-md-12 text-center">
+          <div class="alert alert-primary" role="alert" id="datamessage" style="display:none"></div>
+          <label for="employee">Employee</label>
+          <select class="form-control" id="employee" onchange="checkClockInStatus()"></select>
+        </div>
+      </div>
+
+      <div class="form-row text-center">
+        <div class="form-group col-md-12">
+          <input type="button" value="Clock In" id="clockin" class="btn btn-success btn-custom" onclick="ClockIn()" />
+          <br><input type="button" value="Download Report" id="report"  class="btn btn-outline-dark " onclick="goToReport()" />
+          <br>
+         
+          <div class="alert alert-primary" role="alert" id="message" style="display:none"></div>
+        </div>
+      </div>
+  <div id="break-container" class="break-container text-center" style="display: none;">
+        <div class="form-row">
+          <div class="form-group col-md-12">
+             <input type="button" value="Break 1" id="break1" class="btn btn-warning btn-custom" onclick="Break1(1)" />    
+             <input type="button" value="Break 2 " id="break2" class="btn btn-warning btn-custom" onclick="Break2(2)" />     
+          </div>
+        </div>
+      </div>
+
+
+
+            <div id="lunch-container" class="lunch-container text-center" style="display: none;">
+        <div class="form-row">
+          <div class="form-group col-md-12">
+            <input type="button" value="Lunch 1" id="lunch1" class="btn btn-secondary btn-custom" onclick="Lunch1(1)" />   
+            <input type="button" value="Lunch 2 " id="lunch2" class="btn btn-secondary btn-custom" onclick="Lunch2(2)" /><br>
+             <input type="button" value="Clock Out" id="clockout" class="btn btn-danger btn-custom" onclick="ClockOut()" style="display: none;" />
+             <input type="button" value="Back" id="back" class="btn btn-info btn-custom" onclick="goBack()" style="display: none;" /><br><br>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-row text-center">
+        <div class="form-group col-md-12">
+          <div class="alert alert-primary" role="alert" id="break-lunch-message" style="display:none"></div>
+        </div>
+      </div>
+      
+
+    </form>
+
+
+  </div>
+
+</body>
+
+</html>
+
+
+
+

@@ -1,0 +1,162 @@
+/* Body for Login */
+.login-body {
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Container for Login */
+  .login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+  }
+  
+  /* Login Box */
+  .login-box {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 40px 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 100%;
+    max-width: 400px;
+  }
+  
+  .login-title {
+    margin-bottom: 15px;
+    font-size: 24px;
+    color: #333;
+    font-weight: 600;
+  }
+  
+  .login-subtitle {
+    margin-top: -10px;
+    margin-left: -10px;
+    font-size: 20px;
+  }
+  
+  .login-date {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 20px;
+    font-weight: 500;
+  }
+  
+  /* Input Fields */
+  .input-group {
+    margin-bottom: 15px;
+  }
+  
+  .login-input {
+    width: 90%;
+    padding: 12px 15px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+  }
+  
+  .login-input:focus {
+    border-color: #FC5C7D;
+    box-shadow: 0 0 8px rgba(252, 92, 125, 0.2);
+  }
+  
+  /* Button */
+  .login-btn {
+    width: 100%;
+    padding: 12px 20px;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    margin-top: 10px;
+  }
+  
+  .active-btn:hover {
+    background: linear-gradient(45deg, #FC5C7D, #6A82FB);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+  }
+  
+  .active-btn {
+    background: linear-gradient(45deg, #6A82FB, #FC5C7D);
+  }
+  
+  .disabled-btn {
+    background-color: grey;
+    cursor: not-allowed;
+  }
+  
+  /* Checkbox styling */
+  .login-checkbox {
+    display: flex;
+    align-items: center;
+  }
+  
+  .login-checkbox input {
+    margin-right: 8px;
+    transform: scale(1.2);
+    cursor: pointer;
+  }
+  
+  .login-checkbox label {
+    font-size: 14px;
+  }
+  
+  /* Warning message */
+  .warning-message {
+    color: rgb(172, 32, 32);
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 10px;
+  }
+  
+  /* Mobile Responsiveness */
+  @media (max-width: 768px) {
+    .login-box {
+      padding: 30px 20px;
+    }
+  
+    .login-title {
+      font-size: 22px;
+    }
+  
+    .login-input {
+      padding: 10px 12px;
+      font-size: 14px;
+    }
+  
+    .login-btn {
+      padding: 10px 16px;
+      font-size: 14px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .login-box {
+      width: 90%;
+    }
+  
+    .login-title {
+      font-size: 20px;
+    }
+  
+    .login-input {
+      padding: 8px 10px;
+    }
+  
+    .login-btn {
+      padding: 10px 14px;
+      font-size: 14px;
+    }
+  }
+  

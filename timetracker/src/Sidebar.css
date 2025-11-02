@@ -1,0 +1,86 @@
+/* Sidebar.css */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 200px;
+    background-color: #f4f4f4; /* Light gray background */
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+    transform: translateX(-100%); /* Hide by default */
+  }
+  
+  .sidebar.open {
+    transform: translateX(0); /* Show when open */
+  }
+  
+  .toggle-btn {
+    background-color: #007bff; /* Bootstrap primary color */
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    margin: 10px;
+  }
+  
+  .nav-open {
+    display: block;
+  }
+  
+  .nav-closed {
+    display: none;
+  }
+  
+  .nav-open ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .nav-open ul li {
+    padding: 10px 20px;
+  }
+  
+  .nav-open ul li a {
+    text-decoration: none;
+    color: #333; /* Dark text */
+  }
+  
+  .nav-open ul li a:hover {
+    background-color: #007bff; /* Highlight on hover */
+    color: white;
+  }
+
+  
+  /* Sidebar styling */
+.sidebar {
+    width: 240px;
+    background-color: #2c3e50;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    padding: 0; /* Removed padding */
+    color: white;
+    display: flex;
+    flex-direction: column;
+    margin: 0; /* Removed margin */
+}
+
+.sidebar a, .sidebar button {
+    color: white;
+    padding: 12px;
+    text-align: left;
+    text-decoration: none;
+    display: block;
+    font-size: 1.1em;
+    margin-bottom: 15px;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.sidebar a:hover, .sidebar button:hover {
+    background-color: #34495e;
+}

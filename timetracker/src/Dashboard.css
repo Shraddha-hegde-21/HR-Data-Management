@@ -1,0 +1,93 @@
+.dashboard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: purple; /* Your background color */
+    padding: 20px;
+  }
+  
+  .employee-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 40px; /* Spacing between employee sections */
+    width: 100%; /* Ensure it fits the screen */
+  }
+  
+  .bar-chart, .pie-chart, .scatter-chart {
+    width: 80%; /* Adjust to fit properly on the screen */
+    margin: 20px 0; /* Spacing between charts */
+  }
+  
+  h2, h3 {
+    color: rgb(0, 0, 0); /* Brighter text */
+  }
+
+  /* EmployeeDashboard.css */
+
+.dashboard-container {
+    /* background-color: antiquewhite; */
+    padding: 20px;
+    padding: 10vmin;
+    overflow-x: auto;
+    /* margin-top: 450px; */
+}
+
+.dashboard-title {
+    text-align: center;
+    color: rgb(0, 0, 0);
+}
+
+.employee-section {
+    margin-bottom: 40px;
+}
+
+.employee-title {
+    text-align: center;
+    color: yellow;
+}
+
+.chart-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+    overflow-y: auto;
+    max-height: 600px;
+}
+
+.chart-container {
+    /* max-width: 500px; */
+    margin: auto;
+    width: 60vmin;
+
+}
+
+.chart-title {
+    text-align: center;
+    color: rgb(0, 0, 0);
+    /* width: 50vmin; */
+}
+
+.pie-chart-container {
+    max-width: 300px;
+    margin: auto;
+}
+
+.scatter-chart-container {
+    width: 100vmin;
+    margin: auto;
+}
+
+
+#back{
+    position: fixed;
+    display: flex;
+    align-items: self-start;
+    justify-content: flex-start;
+    left: 0;
+    width: 10vmin;
+    background: none;
+    cursor: pointer;
+
+}
